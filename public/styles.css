@@ -1,0 +1,98 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  height: 100vh;
+  overflow-y: hidden;
+  /* background: #f9f9f9; */
+  /*
+* Created with https://www.css-gradient.com
+* Gradient link: https://www.css-gradient.com/?c1=7b9310&c2=a5dd6e&gt=l&gd=dtt
+*/
+  background: #7b9310;
+  background: linear-gradient(0deg, #7b9310, #a5dd6e);
+}
+
+h1 {
+  text-align: center;
+}
+#span-sublabel {
+  font-size: small;
+  font-style: italic;
+  position: absolute;
+  left: 42%;
+}
+
+#editor {
+  width: 50%;
+  height: 300px;
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+}
+
+.buttons {
+  margin-top: 10px;
+  text-align: center;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: none;
+}
+button:hover {
+  cursor: pointer;
+  /* background: brown;
+  color: white; */
+}
+.buttons .txt:hover {
+  background: lightslategrey;
+  color: white;
+}
+.buttons .pdf:hover {
+  background: orangered;
+  color: white;
+}
+.buttons .html:hover {
+  background: green;
+  color: white;
+}
+.buttons .docx:hover {
+  background: black;
+  color: white;
+}
+.buttons .clear:hover {
+  background: red;
+  color: white;
+}
+main {
+  width: 100%;
+  margin: 3% auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+@media (max-width: 600px) {
+  #editor {
+    width: 90%;
+  }
+  h1 {
+    position: absolute;
+    top: 2%;
+    left: 5;
+    font-size: medium;
+  }
+  #span-sublabel {
+    position: absolute;
+    top: 8%;
+    left: 5%;
+    font-size: x-small;
+  }
+  main {
+    padding-top: 20%;
+  }
+}
